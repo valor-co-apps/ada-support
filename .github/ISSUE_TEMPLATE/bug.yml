@@ -1,0 +1,75 @@
+name: Bug
+description: Something in Ada doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Never post API keys, secrets, tokens, your backend's address, or content from your organization (Wiki pages, work items, code, logs), in the text or in screenshots. Security vulnerabilities: [report them privately](../security/advisories/new) instead.
+  - type: input
+    id: product
+    attributes:
+      label: Where did it happen?
+      description: Azure DevOps, Jira, Confluence, a coding tool (MCP), or the backend.
+    validations:
+      required: true
+  - type: input
+    id: ada-version
+    attributes:
+      label: Ada's version
+      description: Azure DevOps shows it in Organization settings > Extensions; Jira and Confluence in Ada's admin page.
+    validations:
+      required: true
+  - type: input
+    id: backend-version
+    attributes:
+      label: The backend's version
+      description: Ada's Setup page shows it, or /api/health on your backend reports it as "version".
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Who runs your backend?
+      options:
+        - Valor Consulting (managed service)
+        - My organization
+        - I don't know
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open …
+        2. Select …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: correlation-id
+    attributes:
+      label: Correlation ID
+      description: From the error message, if there is one.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Optional. Drop an image here, with anything private hidden.
+  - type: checkboxes
+    id: nothing-private
+    attributes:
+      label: Before you send it
+      options:
+        - label: I removed secrets, tokens and my organization's data from the text and the screenshots.
+          required: true

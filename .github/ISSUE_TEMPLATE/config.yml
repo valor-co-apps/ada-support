@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/valor-co-apps/ada-support/discussions/categories/q-a
+    about: Questions about using or setting up Ada go to Discussions.
+  - name: Report a security vulnerability
+    url: https://github.com/valor-co-apps/ada-support/security/advisories/new
+    about: Privately, never in a public issue.
+  - name: Something private (quotes, invoices, credentials)
+    url: mailto:contact@valor-co.com
+    about: Write to Valor Consulting by e-mail.

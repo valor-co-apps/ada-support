@@ -1,0 +1,27 @@
+name: Feature request
+description: Ask for something Ada doesn't do yet. Look for an existing request first, and give it a 👍.
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Don't post anything from your organization. The requests with the most 👍 show us what matters most.
+  - type: input
+    id: product
+    attributes:
+      label: Where would you use it?
+      description: Azure DevOps, Jira, Confluence, a coding tool (MCP), or the backend.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to get done?
+      description: The problem or the task, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Optional. How you picture Ada helping.
